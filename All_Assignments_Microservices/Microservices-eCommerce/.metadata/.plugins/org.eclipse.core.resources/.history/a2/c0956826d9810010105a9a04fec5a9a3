@@ -1,0 +1,5 @@
+package com.payment.repositry;
+
+public interface PaymentRepository {
+
+}

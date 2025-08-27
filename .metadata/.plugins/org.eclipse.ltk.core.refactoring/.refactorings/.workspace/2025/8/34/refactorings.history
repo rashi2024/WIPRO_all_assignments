@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;api-gateway/src/main/resources/META-INF/additional-spring-configuration-metadata.json&apos;" deleteContents="false" description="Delete resource &apos;api-gateway/src/main/resources/META-INF/additional-spring-configuration-metadata.json&apos;" element1="/api-gateway/src/main/resources/META-INF/additional-spring-configuration-metadata.json" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1755470291922"/>
+</session>
